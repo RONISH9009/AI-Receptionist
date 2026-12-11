@@ -1,0 +1,25 @@
+{
+  "name": "ai-receptionist",
+  "version": "1.0.0",
+  "description": "A terminal-based chat prototype built in **Node.js** (`readline`) to practice patient intake and appointment scheduling workflows for a hospital AI receptionist before integrating a database or voice layer.",
+  "main": "receptionist.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RONISH9009/AI-Receptionist.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RONISH9009/AI-Receptionist/issues"
+  },
+  "homepage": "https://github.com/RONISH9009/AI-Receptionist#readme",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^18.0.10"
+  }
+}
